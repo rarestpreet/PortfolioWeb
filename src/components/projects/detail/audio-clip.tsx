@@ -65,7 +65,7 @@ export default function AudioClip({ src, label }: { src: string; label: string }
         {playing ? <Pause className="size-3.5" /> : <Play className="size-3.5 translate-x-px" />}
       </button>
       <div className="min-w-0 flex-1">
-        <p className="truncate text-[13px] text-foreground/90">{label}</p>
+        <p className="truncate text-[0.8125rem] text-foreground/90">{label}</p>
         <div
           role="slider"
           aria-label="Seek"
@@ -79,7 +79,7 @@ export default function AudioClip({ src, label }: { src: string; label: string }
           <div className="h-full rounded-full bg-brand transition-[width]" style={{ width: `${pct}%` }} />
         </div>
       </div>
-      <span className="shrink-0 font-mono text-[11px] tabular-nums text-muted-foreground">
+      <span className="shrink-0 font-mono text-[0.6875rem] tabular-nums text-muted-foreground">
         {clock(time)} / {clock(duration)}
       </span>
     </div>

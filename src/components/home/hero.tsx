@@ -111,14 +111,14 @@ export default function Hero({
         <div className="min-w-0">
           <h1
             {...rise(0.06)}
-            className="animate-rise text-foreground text-[15px] font-medium"
+            className="animate-rise text-foreground text-[0.9375rem] font-medium"
           >
             {home.greeting} <Wave />
           </h1>
 
           <p
             {...rise(0.12)}
-            className="animate-rise mt-3 max-w-xl text-2xl leading-tight font-semibold tracking-tight text-balance sm:text-[28px]"
+            className="animate-rise mt-3 max-w-xl text-2xl leading-tight font-semibold tracking-tight text-balance sm:text-[1.75rem]"
           >
             {home.headline}
           </p>
@@ -126,7 +126,7 @@ export default function Hero({
           {/* A blank line in the summary starts a new paragraph. */}
           <div
             {...rise(0.18)}
-            className="animate-rise text-muted-foreground mt-4 max-w-xl space-y-3 text-[15px] leading-relaxed text-pretty"
+            className="animate-rise text-muted-foreground mt-4 max-w-xl space-y-3 text-[0.9375rem] leading-relaxed text-pretty"
           >
             {home.summary.split(/\n\s*\n/).map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
@@ -135,7 +135,7 @@ export default function Hero({
 
           <div
             {...rise(0.24)}
-            className="animate-rise text-muted-foreground mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[15px]"
+            className="animate-rise text-muted-foreground mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.9375rem]"
           >
             <span className="flex items-center gap-1.5">
               <MapPin className="size-3.5" />

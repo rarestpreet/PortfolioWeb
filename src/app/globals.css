@@ -116,7 +116,9 @@
     background-color: var(--selection-background);
     color: var(--selection-color);
   }
+  /* Everything is sized in rem, so this one value scales text, spacing and the frame. */
   html {
+    font-size: 106.25%; /* 17px */
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -332,5 +334,24 @@
   .beam-border {
     animation: none;
     --beam: linear-gradient(hsl(var(--brand)), hsl(var(--brand)));
+  }
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 112.5%; /* 18px */
+  }
+}
+
+/* Larger screens get larger type; the section index still fits in the side gutter. */
+@media (min-width: 1440px) {
+  html {
+    font-size: 118.75%; /* 19px */
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 125%; /* 20px */
   }
 }

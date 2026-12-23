@@ -21,7 +21,7 @@ export function Figure({ src, alt, caption }: { src: string; alt: string; captio
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={src} alt={alt} loading="lazy" className="w-full rounded-md border border-border bg-muted" />
       {caption && (
-        <figcaption className="mt-2.5 text-[13px] leading-relaxed text-muted-foreground">{caption}</figcaption>
+        <figcaption className="mt-2.5 text-[0.8125rem] leading-relaxed text-muted-foreground">{caption}</figcaption>
       )}
     </figure>
   );
@@ -49,7 +49,7 @@ export function Listen({
       )}
       <AudioClip src={src} label={label} />
       {caption && (
-        <figcaption className="mt-2.5 text-[13px] leading-relaxed text-muted-foreground">{caption}</figcaption>
+        <figcaption className="mt-2.5 text-[0.8125rem] leading-relaxed text-muted-foreground">{caption}</figcaption>
       )}
     </figure>
   );
@@ -85,16 +85,16 @@ export function Post({
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="truncate text-[14px] font-medium text-foreground">{name}</p>
-          <p className="truncate font-mono text-[11px] text-muted-foreground">
+          <p className="truncate text-[0.875rem] font-medium text-foreground">{name}</p>
+          <p className="truncate font-mono text-[0.6875rem] text-muted-foreground">
             @{handle}
             {followers && <> · {followers} followers</>}
           </p>
         </div>
         <XTwitterIcon className="mt-0.5 size-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
       </div>
-      <div className="text-[14px] leading-relaxed text-foreground/85 [&>p]:m-0">{children}</div>
-      <div className="mt-auto flex items-center justify-between gap-2 font-mono text-[11px] text-muted-foreground">
+      <div className="text-[0.875rem] leading-relaxed text-foreground/85 [&>p]:m-0">{children}</div>
+      <div className="mt-auto flex items-center justify-between gap-2 font-mono text-[0.6875rem] text-muted-foreground">
         <span>{[stats, date].filter(Boolean).join(" · ")}</span>
         <ArrowUpRight className="size-3 transition-colors group-hover:text-brand" />
       </div>

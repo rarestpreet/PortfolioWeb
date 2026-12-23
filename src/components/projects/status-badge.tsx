@@ -33,7 +33,7 @@ export function StatusBadge({ status, className }: { status: string; className?:
   return (
     <span
       className={cn(
-        "rounded border px-1.5 py-px font-mono text-[10px] uppercase tracking-wide",
+        "rounded border px-1.5 py-px font-mono text-[0.625rem] uppercase tracking-wide",
         s.className,
         className,
       )}

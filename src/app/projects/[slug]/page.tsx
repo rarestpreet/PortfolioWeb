@@ -74,7 +74,7 @@ function HeaderLink({ href, primary, children }: { href: string; primary?: boole
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group inline-flex h-7 items-center gap-1.5 rounded-md border px-2.5 font-mono text-[12px] transition-colors ${
+      className={`group inline-flex h-7 items-center gap-1.5 rounded-md border px-2.5 font-mono text-[0.75rem] transition-colors ${
         primary
           ? "border-border text-foreground hover:border-foreground/40 hover:bg-muted/40"
           : "border-border text-muted-foreground hover:border-foreground/40 hover:text-foreground"
@@ -158,7 +158,7 @@ export default async function ProjectPage({ params }) {
           title={
             <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-1">
               {project.title}
-              <StatusBadge status={project.status} className="text-[11px]" />
+              <StatusBadge status={project.status} className="text-[0.6875rem]" />
             </span>
           }
           actions={
@@ -233,7 +233,7 @@ export default async function ProjectPage({ params }) {
         ))}
 
         {repo && (
-          <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-dashed border-border px-6 py-3 font-mono text-[11px] text-muted-foreground">
+          <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-dashed border-border px-6 py-3 font-mono text-[0.6875rem] text-muted-foreground">
             <a
               href={repo.url}
               target="_blank"
@@ -277,10 +277,10 @@ export default async function ProjectPage({ params }) {
                 href={projectPath(prev)}
                 className="group flex flex-col gap-1 border-dashed border-border px-6 py-4 transition-colors hover:bg-muted/30 sm:border-r"
               >
-                <span className="inline-flex items-center gap-1 font-mono text-[11px] text-muted-foreground">
+                <span className="inline-flex items-center gap-1 font-mono text-[0.6875rem] text-muted-foreground">
                   <ArrowLeft className="size-3 transition-transform group-hover:-translate-x-0.5" /> Previous
                 </span>
-                <span className="text-[14px] font-medium">{prev.title}</span>
+                <span className="text-[0.875rem] font-medium">{prev.title}</span>
               </Link>
             ) : null}
             {next && (
@@ -288,10 +288,10 @@ export default async function ProjectPage({ params }) {
                 href={projectPath(next)}
                 className={`group flex flex-col items-end gap-1 border-dashed border-border px-6 py-4 text-right transition-colors hover:bg-muted/30 ${prev ? "border-t sm:border-t-0" : "sm:col-span-2"}`}
               >
-                <span className="inline-flex items-center gap-1 font-mono text-[11px] text-muted-foreground">
+                <span className="inline-flex items-center gap-1 font-mono text-[0.6875rem] text-muted-foreground">
                   Next <ArrowRight className="size-3 transition-transform group-hover:translate-x-0.5" />
                 </span>
-                <span className="text-[14px] font-medium">{next.title}</span>
+                <span className="text-[0.875rem] font-medium">{next.title}</span>
               </Link>
             )}
           </nav>

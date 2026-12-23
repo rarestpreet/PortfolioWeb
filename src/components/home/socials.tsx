@@ -66,7 +66,7 @@ function ProfileCard({
           <span className="font-mono text-xs text-muted-foreground">{data.username}</span>
         </div>
       </div>
-      {data.bio && <p className="line-clamp-3 text-[13px] leading-snug">{data.bio}</p>}
+      {data.bio && <p className="line-clamp-3 text-[0.8125rem] leading-snug">{data.bio}</p>}
       {data.location && (
         <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
           <LocationIcon className="size-3.5 shrink-0" />
@@ -178,7 +178,12 @@ function SocialCell({
   );
 
   return social.url ? (
-    <a href={social.url} target="_blank" rel="noopener noreferrer" {...shared}>
+    <a
+      href={social.url}
+      // A tel: link dials in place; only web profiles open a new tab.
+      {...(/^https?:/i.test(social.url) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      {...shared}
+    >
       {body}
     </a>
   ) : (

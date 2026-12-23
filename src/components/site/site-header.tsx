@@ -77,7 +77,7 @@ function RepoButton({ repo, stars }: { repo: string; stars: number | null }) {
             <span className="hidden sm:inline">Star</span>
           </span>
           {stars !== null && (
-            <span className="border-border flex h-full items-center gap-1 border-l px-2 font-mono text-[11px] tabular-nums">
+            <span className="border-border flex h-full items-center gap-1 border-l px-2 font-mono text-[0.6875rem] tabular-nums">
               <Star className="size-3 transition-colors group-hover:fill-amber-400 group-hover:text-amber-400" />
               {stars}
             </span>
@@ -140,7 +140,7 @@ export default function SiteHeader({
                 href={link.path}
                 aria-current={isActive(link.path) ? "page" : undefined}
                 className={cn(
-                  "hover:text-foreground focus-visible:ring-ring rounded-md px-2.5 py-1 text-[13px] transition-colors focus-visible:outline-none focus-visible:ring-1",
+                  "hover:text-foreground focus-visible:ring-ring rounded-md px-2.5 py-1 text-[0.8125rem] transition-colors focus-visible:outline-none focus-visible:ring-1",
                   isActive(link.path) ? "text-foreground" : "text-muted-foreground",
                 )}
               >
@@ -208,7 +208,7 @@ export default function SiteHeader({
                       aria-current={isActive(link.path) ? "page" : undefined}
                       onClick={() => setOpen(false)}
                       className={cn(
-                        "flex items-center justify-between py-2.5 text-[15px] transition-colors",
+                        "flex items-center justify-between py-2.5 text-[0.9375rem] transition-colors",
                         isActive(link.path) ? "text-foreground" : "text-muted-foreground",
                       )}
                     >

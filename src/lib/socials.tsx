@@ -32,6 +32,7 @@ import {
   SiTwitch,
   SiYoutube,
 } from "react-icons/si";
+import { Phone as PhoneIcon } from "lucide-react";
 import GithubIcon from "@/components/icons/github";
 import LinkedinIcon from "@/components/icons/linkedin";
 import XTwitterIcon from "@/components/icons/x-twitter";
@@ -65,6 +66,14 @@ type Platform = {
  * site.config.ts to show it; leave it blank to hide it.
  */
 const PLATFORMS = {
+  // Contact: a number as you want it shown, e.g. "+91 89601 42944". Links as tel: so phones can dial it.
+  phone: {
+    label: "Phone",
+    icon: PhoneIcon,
+    url: (h) => `tel:${h.replace(/[^\d+]/g, "")}`,
+    display: (h) => h,
+  },
+
   // Social
   twitter: { label: "Twitter", icon: XTwitterIcon, url: (h) => `https://x.com/${h}` },
   github: { label: "GitHub", icon: GithubIcon, url: (h) => `https://github.com/${h}` },

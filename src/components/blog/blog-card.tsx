@@ -49,14 +49,14 @@ export default function BlogCard({ post, wide = false, className }: { post: Post
 
       <div className="relative flex min-w-0 flex-1 flex-col gap-1.5">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="text-[15px] font-semibold leading-snug tracking-tight">{post.title}</h3>
+          <h3 className="text-[0.9375rem] font-semibold leading-snug tracking-tight">{post.title}</h3>
           <Arrow className="mt-0.5 size-3.5 shrink-0 text-muted-foreground/50 transition-all duration-200 group-hover:translate-x-0.5 group-hover:text-brand" />
         </div>
 
         {post.excerpt && (
           <p
             className={cn(
-              "text-[13px] leading-relaxed text-muted-foreground",
+              "text-[0.8125rem] leading-relaxed text-muted-foreground",
               wide ? "line-clamp-3" : "line-clamp-2"
             )}
           >
@@ -64,7 +64,7 @@ export default function BlogCard({ post, wide = false, className }: { post: Post
           </p>
         )}
 
-        <div className="mt-1 flex items-center gap-2 font-mono text-[11px] text-muted-foreground">
+        <div className="mt-1 flex items-center gap-2 font-mono text-[0.6875rem] text-muted-foreground">
           <span>{post.date}</span>
           <span aria-hidden>·</span>
           {external ? <span>Article on 𝕏</span> : <ViewCounter slug={post.slug} readOnly />}

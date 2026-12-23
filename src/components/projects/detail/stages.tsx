@@ -15,8 +15,8 @@ export function Stages({ prompt, children }: { prompt?: string; children: ReactN
     <div className="my-8 overflow-hidden rounded-md border border-border">
       {prompt && (
         <div className="border-b border-dashed border-border bg-muted/30 px-4 py-3">
-          <p className="font-mono text-[11px] uppercase tracking-wide text-muted-foreground">Prompt</p>
-          <p className="mt-1 text-[14px] text-foreground">{prompt}</p>
+          <p className="font-mono text-[0.6875rem] uppercase tracking-wide text-muted-foreground">Prompt</p>
+          <p className="mt-1 text-[0.875rem] text-foreground">{prompt}</p>
         </div>
       )}
       <ol className="divide-y divide-dashed divide-border">{children}</ol>
@@ -39,14 +39,14 @@ export function Stage({
   return (
     <li className="grid gap-2 px-4 py-4 sm:grid-cols-[9rem_1fr] sm:gap-5">
       <div>
-        <p className="text-[13px] font-medium text-foreground">{label}</p>
-        {note && <p className="mt-0.5 font-mono text-[11px] text-muted-foreground">{note}</p>}
+        <p className="text-[0.8125rem] font-medium text-foreground">{label}</p>
+        {note && <p className="mt-0.5 font-mono text-[0.6875rem] text-muted-foreground">{note}</p>}
       </div>
       <div
         className={`text-foreground/85 [&_p+p]:mt-2 [&_p]:!m-0 [&_p]:!leading-relaxed ${
           mono
-            ? "font-mono text-muted-foreground [overflow-wrap:anywhere] [&_p]:!text-[12px]"
-            : "[&_p]:!text-[14px]"
+            ? "font-mono text-muted-foreground [overflow-wrap:anywhere] [&_p]:!text-[0.75rem]"
+            : "[&_p]:!text-[0.875rem]"
         }`}
       >
         {children}

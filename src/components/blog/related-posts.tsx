@@ -31,13 +31,13 @@ export default async function RelatedPosts({ currentSlug, currentType, limit = 3
               className="group relative flex items-start gap-4 px-6 py-3.5 outline-none focus-visible:bg-muted/30"
             >
               <span className="hatch pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-              <span className="relative hidden w-20 shrink-0 pt-0.5 font-mono text-[11px] text-muted-foreground sm:block">
+              <span className="relative hidden w-20 shrink-0 pt-0.5 font-mono text-[0.6875rem] text-muted-foreground sm:block">
                 {post.date}
               </span>
               <span className="relative flex min-w-0 flex-col gap-1">
                 <span className="text-sm font-medium leading-snug">{post.title}</span>
                 {post.excerpt && (
-                  <span className="line-clamp-2 text-[13px] leading-relaxed text-muted-foreground">
+                  <span className="line-clamp-2 text-[0.8125rem] leading-relaxed text-muted-foreground">
                     {post.excerpt}
                   </span>
                 )}

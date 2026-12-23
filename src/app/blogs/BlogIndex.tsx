@@ -46,7 +46,7 @@ function SortDropdown({ value, onChange }: { value: Sort; onChange: (next: Sort)
         aria-expanded={open}
         aria-label="Sort posts"
         onClick={() => setOpen((prev) => !prev)}
-        className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md border border-border bg-background px-2.5 font-mono text-[11px] text-foreground outline-none transition-colors hover:bg-muted/50 focus-visible:ring-1 focus-visible:ring-ring"
+        className="flex h-7 cursor-pointer items-center gap-1.5 rounded-md border border-border bg-background px-2.5 font-mono text-[0.6875rem] text-foreground outline-none transition-colors hover:bg-muted/50 focus-visible:ring-1 focus-visible:ring-ring"
       >
         <span>{value}</span>
         <ChevronDown
@@ -61,7 +61,7 @@ function SortDropdown({ value, onChange }: { value: Sort; onChange: (next: Sort)
         <ul
           role="listbox"
           aria-label="Sort order"
-          className="absolute right-0 z-30 mt-1.5 min-w-[132px] overflow-hidden rounded-md border border-border bg-popover p-1 text-popover-foreground shadow-md"
+          className="absolute right-0 z-30 mt-1.5 min-w-[8.25rem] overflow-hidden rounded-md border border-border bg-popover p-1 text-popover-foreground shadow-md"
         >
           {SORTS.map((option) => {
             const active = option === value;
@@ -74,7 +74,7 @@ function SortDropdown({ value, onChange }: { value: Sort; onChange: (next: Sort)
                     setOpen(false);
                   }}
                   className={cn(
-                    "flex w-full cursor-pointer items-center justify-between gap-2 rounded-sm px-2 py-1.5 text-left font-mono text-[11px] transition-colors",
+                    "flex w-full cursor-pointer items-center justify-between gap-2 rounded-sm px-2 py-1.5 text-left font-mono text-[0.6875rem] transition-colors",
                     active
                       ? "bg-muted font-medium text-foreground"
                       : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
@@ -142,12 +142,12 @@ export default function BlogIndex({
               aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
               className={cn(
-                "flex items-center gap-1.5 rounded-md px-2 py-1 text-[14px] transition-colors",
+                "flex items-center gap-1.5 rounded-md px-2 py-1 text-[0.875rem] transition-colors",
                 tab === t.id ? "font-medium text-foreground" : "text-muted-foreground hover:text-foreground"
               )}
             >
               {t.label}
-              <span className="font-mono text-[11px] text-muted-foreground">{lists[t.id].length}</span>
+              <span className="font-mono text-[0.6875rem] text-muted-foreground">{lists[t.id].length}</span>
             </button>
           ))}
         </div>
@@ -169,7 +169,7 @@ export default function BlogIndex({
       </div>
 
       {posts.length === 0 ? (
-        <p className="px-6 py-10 text-[14px] text-muted-foreground">
+        <p className="px-6 py-10 text-[0.875rem] text-muted-foreground">
           {query ? "No posts match that search." : "Nothing here yet."}
         </p>
       ) : (

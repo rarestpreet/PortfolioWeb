@@ -24,7 +24,7 @@ const createHeading = (level: number) => {
         : level === 2
         ? "text-xl mt-12 mb-4"
         : level === 3
-        ? "text-[17px] mt-8 mb-3"
+        ? "text-[1.0625rem] mt-8 mb-3"
         : level === 4
         ? "text-base mt-6 mb-2"
         : "text-sm mt-4 mb-1";
@@ -59,7 +59,7 @@ export const mdxComponents = {
   h6: createHeading(6),
   p: ({ children, ...props }: any) => (
     <p
-      className="mb-5 text-[16px] leading-[1.8] text-foreground/80"
+      className="mb-5 text-[1rem] leading-[1.8] text-foreground/80"
       {...props}
     >
       {children}
@@ -75,7 +75,7 @@ export const mdxComponents = {
   ),
   ol: ({ children, ...props }: any) => (
     <ol
-      className="mb-5 list-decimal space-y-1.5 pl-5 marker:font-mono marker:text-[13px] marker:text-muted-foreground/60"
+      className="mb-5 list-decimal space-y-1.5 pl-5 marker:font-mono marker:text-[0.8125rem] marker:text-muted-foreground/60"
       {...props}
     >
       {children}
@@ -83,7 +83,7 @@ export const mdxComponents = {
   ),
   li: ({ children, ...props }: any) => (
     <li
-      className="pl-1 text-[16px] leading-[1.75] text-foreground/80"
+      className="pl-1 text-[1rem] leading-[1.75] text-foreground/80"
       {...props}
     >
       {children}
@@ -91,7 +91,7 @@ export const mdxComponents = {
   ),
   blockquote: ({ children, ...props }: any) => (
     <blockquote
-      className="my-6 border-l-2 border-brand/60 pl-4 text-[16px] italic leading-relaxed text-foreground/80 [&_p]:mb-0"
+      className="my-6 border-l-2 border-brand/60 pl-4 text-[1rem] italic leading-relaxed text-foreground/80 [&_p]:mb-0"
       {...props}
     >
       {children}
@@ -184,7 +184,7 @@ export const mdxComponents = {
   tr: ({ children, ...props }: any) => <tr {...props}>{children}</tr>,
   th: ({ children, ...props }: any) => (
     <th
-      className="px-4 py-2.5 text-left font-mono text-[11px] font-medium uppercase tracking-wider text-muted-foreground"
+      className="px-4 py-2.5 text-left font-mono text-[0.6875rem] font-medium uppercase tracking-wider text-muted-foreground"
       {...props}
     >
       {children}
@@ -192,7 +192,7 @@ export const mdxComponents = {
   ),
   td: ({ children, ...props }: any) => (
     <td
-      className="px-4 py-2.5 text-[14px] text-foreground/80"
+      className="px-4 py-2.5 text-[0.875rem] text-foreground/80"
       {...props}
     >
       {children}

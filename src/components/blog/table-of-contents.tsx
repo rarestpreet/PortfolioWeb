@@ -141,7 +141,7 @@ export default function TableOfContents({ content }: { content: string }) {
         className="fixed top-1/2 z-30 hidden max-h-[70vh] -translate-y-1/2 flex-col items-end overflow-y-auto xl:flex"
         style={{ right: "calc(50% + var(--frame-width) / 2 + 2rem)" }}
       >
-        <span className="mb-3 rounded bg-background px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+        <span className="mb-3 rounded bg-background px-1.5 py-0.5 font-mono text-[0.6875rem] uppercase tracking-wider text-muted-foreground">
           On this page
         </span>
         <ul className="flex flex-col items-end">{headings.map((h) => item(h, "side"))}</ul>
@@ -153,7 +153,7 @@ export default function TableOfContents({ content }: { content: string }) {
           type="button"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="flex w-full items-center justify-between px-4 py-3 text-[13px] font-medium"
+          className="flex w-full items-center justify-between px-4 py-3 text-[0.8125rem] font-medium"
         >
           On this page
           <ChevronDown className={cn("size-4 text-muted-foreground transition-transform", open && "rotate-180")} />

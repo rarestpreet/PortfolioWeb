@@ -95,12 +95,12 @@ export default function ProjectIndex({
                 aria-selected={tab === t.id}
                 onClick={() => setTab(t.id)}
                 className={cn(
-                  "flex items-center gap-1.5 rounded-md px-2 py-1 text-[14px] transition-colors",
+                  "flex items-center gap-1.5 rounded-md px-2 py-1 text-[0.875rem] transition-colors",
                   tab === t.id ? "font-medium text-foreground" : "text-muted-foreground hover:text-foreground"
                 )}
               >
                 {t.label}
-                <span className="font-mono text-[11px] text-muted-foreground">{t.count}</span>
+                <span className="font-mono text-[0.6875rem] text-muted-foreground">{t.count}</span>
               </button>
             ))}
           </div>

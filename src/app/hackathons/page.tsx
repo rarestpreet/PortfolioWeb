@@ -81,7 +81,7 @@ function Entry({ h }: { h: Hackathon }) {
       <div className="flex items-start gap-3">
         <span
           className={cn(
-            "mt-0.5 min-w-11 shrink-0 rounded border px-1 py-0.5 text-center font-mono text-[11px] font-medium",
+            "mt-0.5 min-w-11 shrink-0 rounded border px-1 py-0.5 text-center font-mono text-[0.6875rem] font-medium",
             medal[rank(h.placement)],
           )}
         >
@@ -89,14 +89,14 @@ function Entry({ h }: { h: Hackathon }) {
         </span>
         <div className="flex min-w-0 flex-1 flex-col">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h3 className="text-[15px] font-semibold tracking-tight">
+            <h3 className="text-[0.9375rem] font-semibold tracking-tight">
               {h.title}
             </h3>
-            <span className="text-muted-foreground font-mono text-[11px]">
+            <span className="text-muted-foreground font-mono text-[0.6875rem]">
               {h.year}
             </span>
           </div>
-          <p className="text-muted-foreground text-[13px]">
+          <p className="text-muted-foreground text-[0.8125rem]">
             {h.event}
             {h.college && (
               <span className="text-muted-foreground/70"> · {h.college}</span>
@@ -105,7 +105,7 @@ function Entry({ h }: { h: Hackathon }) {
         </div>
       </div>
 
-      <p className="text-muted-foreground mt-4 text-[14px] leading-relaxed sm:pl-14">
+      <p className="text-muted-foreground mt-4 text-[0.875rem] leading-relaxed sm:pl-14">
         {Array.isArray(body)
           ? body.map((seg, i) =>
               seg.bold ? (

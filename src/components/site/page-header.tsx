@@ -19,25 +19,25 @@ export default function PageHeader({ title, description, meta, back, actions }: 
       {back && (
         <Link
           href={back.href}
-          className="group mb-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground transition-colors hover:text-foreground"
+          className="group mb-6 inline-flex items-center gap-1.5 text-[0.8125rem] text-muted-foreground transition-colors hover:text-foreground"
         >
           <ArrowLeft className="size-3.5 transition-transform group-hover:-translate-x-0.5" />
           {back.label}
         </Link>
       )}
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <h1 className="text-balance text-2xl font-semibold leading-tight tracking-tight sm:text-[28px]">
+        <h1 className="text-balance text-2xl font-semibold leading-tight tracking-tight sm:text-[1.75rem]">
           {title}
         </h1>
         {actions && <div className="flex shrink-0 items-center gap-1.5">{actions}</div>}
       </div>
       {description && (
-        <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted-foreground">
+        <p className="mt-3 max-w-xl text-[0.9375rem] leading-relaxed text-muted-foreground">
           {description}
         </p>
       )}
       {meta && (
-        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-muted-foreground">
+        <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[0.6875rem] text-muted-foreground">
           {meta}
         </div>
       )}

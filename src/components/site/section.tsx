@@ -18,10 +18,10 @@ export default function Section({ id, title, meta, more, className, children }: 
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-12 pt-10">
       <div className="section-bar">
-        <h2 id={`${id}-title`} className="text-[15px] font-medium tracking-tight">
+        <h2 id={`${id}-title`} className="text-[0.9375rem] font-medium tracking-tight">
           {title}
         </h2>
-        {meta && <span className="font-mono text-[11px] text-muted-foreground">{meta}</span>}
+        {meta && <span className="font-mono text-[0.6875rem] text-muted-foreground">{meta}</span>}
       </div>
 
       <div className={cn(className)}>{children}</div>

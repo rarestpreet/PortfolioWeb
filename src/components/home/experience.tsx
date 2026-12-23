@@ -33,14 +33,14 @@ export default async function Experience() {
                 </span>
               )}
               <div className="flex min-w-0 flex-col">
-                <h3 className="text-[15px] font-semibold tracking-tight">{company}</h3>
-                <span className="font-mono text-[11px] text-muted-foreground">
+                <h3 className="text-[0.9375rem] font-semibold tracking-tight">{company}</h3>
+                <span className="font-mono text-[0.6875rem] text-muted-foreground">
                   {city && `${city} · `}
                   {formatTenure(tenure)}
                 </span>
               </div>
               {current && (
-                <span className="ml-auto rounded border border-brand/30 bg-brand/10 px-1.5 py-px font-mono text-[10px] uppercase tracking-wide text-brand">
+                <span className="ml-auto rounded border border-brand/30 bg-brand/10 px-1.5 py-px font-mono text-[0.625rem] uppercase tracking-wide text-brand">
                   Present
                 </span>
               )}
@@ -48,10 +48,10 @@ export default async function Experience() {
 
             <ol className="ml-5 mt-1">
               {roles.map((role, i) => (
-                <TreeItem key={role.role} last={i === roles.length - 1} elbow="h-[22px]" className="pt-3">
+                <TreeItem key={role.role} last={i === roles.length - 1} elbow="h-[1.375rem]" className="pt-3">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
                     <h4 className="text-sm font-medium">{role.role}</h4>
-                    <span className="font-mono text-[11px] text-muted-foreground">
+                    <span className="font-mono text-[0.6875rem] text-muted-foreground">
                       {role.year} · {formatTenure(monthsBetween(role.year))}
                     </span>
                   </div>

@@ -55,7 +55,7 @@ export default async function Hackathons() {
               <span className="hatch pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
               <span
                 className={cn(
-                  "relative min-w-11 shrink-0 rounded border px-1 py-0.5 text-center font-mono text-[11px] font-medium",
+                  "relative min-w-11 shrink-0 rounded border px-1 py-0.5 text-center font-mono text-[0.6875rem] font-medium",
                   medal[h.placement]
                 )}
               >
@@ -63,10 +63,10 @@ export default async function Hackathons() {
               </span>
               <span className="relative flex min-w-0 flex-col">
                 <span className="text-sm font-medium leading-tight">{h.title}</span>
-                <span className="truncate text-[13px] text-muted-foreground">{h.event}</span>
+                <span className="truncate text-[0.8125rem] text-muted-foreground">{h.event}</span>
               </span>
               <span className="relative ml-auto flex shrink-0 items-center gap-3">
-                <span className="font-mono text-[11px] text-muted-foreground">{h.year}</span>
+                <span className="font-mono text-[0.6875rem] text-muted-foreground">{h.year}</span>
                 <ArrowUpRight className="size-3.5 text-muted-foreground/50 transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
               </span>
             </a>
