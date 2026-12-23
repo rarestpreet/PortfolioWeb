@@ -1,0 +1,484 @@
+{
+  "identity": {
+    "name": "Arpit Goswami",
+    "alternateName": "Arpit",
+    "affiliation": {
+      "name": "KIET Group of Institutions",
+      "url": "https://www.kiet.edu"
+    },
+    "title": "Backend Software Engineer",
+    "tagline": "Backend & Full-Stack Systems",
+    "bio": "Software developer building backend and full-stack systems that hold up under load, mostly in Java, Spring Boot and React.",
+    "knowsAbout": [
+      "Java",
+      "Spring Boot",
+      "Rate Limiting",
+      "Redis",
+      "PostgreSQL",
+      "REST APIs",
+      "Microservices",
+      "Docker",
+      "CI/CD",
+      "AWS"
+    ],
+    "location": {
+      "label": "Ghaziabad, India",
+      "timeZone": "Asia/Kolkata"
+    },
+    "photo": {
+      "light": "https://github.com/rarestpreet.png",
+      "dark": "https://github.com/rarestpreet.png"
+    }
+  },
+  "home": {
+    "greeting": "Hey, I'm Arpit",
+    "headline": "I build backends that hold up under load.",
+    "summary": "I'm a B.Tech IT student at KIET and a software development intern at Netoyed, where I work on the National Career Service microservices backend.\n\nI work mostly in Java and React, and pick tools to fit the problem: Node.js, Python, Redis, PostgreSQL, MongoDB, Docker, AWS and GitHub Actions. I load-test what I build, so the numbers on this site are measured, not guessed.",
+    "contact": "Hiring for backend or full-stack roles, or building something that has to survive real traffic? Let's talk.",
+    "sections": {
+      "socials": {
+        "title": "Socials"
+      },
+      "work": {
+        "title": "Work"
+      },
+      "experience": {
+        "title": "Experience"
+      },
+      "hackathons": {
+        "title": "Hackathons"
+      },
+      "writing": {
+        "title": "Writing"
+      },
+      "contact": {
+        "title": "Get in touch",
+        "short": "Contact"
+      }
+    }
+  },
+  "pages": {
+    "projects": {
+      "title": "Projects",
+      "description": "Backend projects by Arpit Goswami: API protection, a URL shortener, an address intelligence API and a Q&A platform.",
+      "intro": "Backend services I've built, deployed and load-tested."
+    },
+    "experience": {
+      "title": "Experience",
+      "description": "Arpit Goswami's engineering internships and roles.",
+      "intro": "Where I've worked and what I built there."
+    },
+    "hackathons": {
+      "title": "Hackathons",
+      "description": "Hackathon projects.",
+      "intro": "Weekends spent building under pressure."
+    },
+    "blogs": {
+      "title": "Blogs",
+      "description": "Writing on backend engineering, rate limiting and system design.",
+      "intro": "Notes on backend engineering and building systems."
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "New posts sent straight to your inbox when they go up.",
+      "intro": "New posts on backend engineering, sent to your inbox when published.",
+      "promises": [
+        "Only when there's a new post",
+        "No spam, no selling your email",
+        "Unsubscribe in one click"
+      ]
+    },
+    "research": {
+      "title": "Research",
+      "description": "Research and experiments.",
+      "intro": "Research and experimental projects."
+    },
+    "notFound": {
+      "eyebrow": "404 · Page not found",
+      "title": "This request got rate limited into the void.",
+      "intro": "The link might be broken, or the page moved. One of these should get you back on track."
+    }
+  },
+  "writing": {
+    "external": []
+  },
+  "contact": {
+    "email": "arpit.personal.2003@gmail.com",
+    "url": "http://localhost:3000",
+    "calUrl": "",
+    "resumeUrl": "https://drive.google.com/file/d/16GLJYJwM5OKnu8xrUgITzKd9oFg1XFoR/view?usp=sharing"
+  },
+  "repo": "",
+  "assetsUrl": "/assets",
+  "assets": {
+    "ogImage": "/brand/og",
+    "blogOgImage": "/brand/og",
+    "favicon": "/brand/icon.svg",
+    "footerQuote": "429: Too Many Requests. Come back soon.",
+    "footerArt": null,
+    "introArt": null
+  },
+  "socials": {
+    "twitter": "",
+    "github": "rarestpreet",
+    "linkedin": "arpitgoswami-03",
+    "leetcode": "rarestpreet",
+    "phone": "+91 89601 42944",
+    "tryhackme": "",
+    "codeforces": "",
+    "instagram": "",
+    "youtube": "",
+    "threads": "",
+    "bluesky": "",
+    "mastodon": "",
+    "reddit": "",
+    "discord": "",
+    "telegram": "",
+    "facebook": "",
+    "tiktok": "",
+    "twitch": "",
+    "medium": "",
+    "devto": "",
+    "hashnode": "",
+    "substack": "",
+    "gitlab": "",
+    "stackoverflow": "",
+    "huggingface": "",
+    "devpost": "",
+    "kaggle": "",
+    "npm": "",
+    "producthunt": "",
+    "peerlist": "",
+    "dribbble": "",
+    "behance": "",
+    "codechef": "",
+    "hackerrank": "",
+    "geeksforgeeks": "",
+    "hackthebox": ""
+  },
+  "socialPreviews": {
+    "linkedin": {
+      "headline": "Software Development Intern at Netoyed | Java, Spring Boot, React",
+      "location": "Ghaziabad, Uttar Pradesh, India",
+      "connections": ""
+    }
+  },
+  "seo": {
+    "titleTemplate": "%s | Arpit Goswami",
+    "defaultTitle": "Arpit Goswami — Backend Software Engineer",
+    "defaultDescription": "Arpit Goswami is a backend and full-stack developer building Java, Spring Boot and Node.js services with Redis, PostgreSQL, Docker and AWS.",
+    "keywords": [
+      "Arpit Goswami",
+      "rarestpreet",
+      "Backend Engineer",
+      "Java",
+      "Spring Boot",
+      "Rate Limiting",
+      "Redis",
+      "Full-Stack Developer",
+      "KIET"
+    ],
+    "twitterHandle": "",
+    "locale": "en_IN",
+    "themeColor": "#0B0D0E"
+  },
+  "nav": [
+    {
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "path": "/projects",
+      "name": "Projects"
+    },
+    {
+      "path": "/experience",
+      "name": "Experience"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Software Development Intern",
+      "year": "Aug 2026 - Present",
+      "company": "Netoyed",
+      "type": "Internship",
+      "responsibility": [
+        [
+          {
+            "text": "Built "
+          },
+          {
+            "text": "centralized consent management with an immutable audit trail",
+            "bold": true
+          },
+          {
+            "text": " for data sharing between users, NCS and partner platforms."
+          }
+        ],
+        [
+          {
+            "text": "Built a "
+          },
+          {
+            "text": "WhatsApp consent flow",
+            "bold": true
+          },
+          {
+            "text": " so users can grant or deny data sharing from their messaging app."
+          }
+        ],
+        [
+          {
+            "text": "Added "
+          },
+          {
+            "text": "multi-layer data validation",
+            "bold": true
+          },
+          {
+            "text": " across services to reduce bad data and keep records consistent."
+          }
+        ],
+        [
+          {
+            "text": "Created the "
+          },
+          {
+            "text": "deployment pipeline for a new UAT environment",
+            "bold": true
+          },
+          {
+            "text": " with image build, push, deployment, health check and cleanup."
+          }
+        ]
+      ],
+      "techstacks": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "REST APIs",
+        "CI/CD"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Limitzz",
+      "seoTitle": "Limitzz | Adaptive API Protection as a Service",
+      "featured": true,
+      "category": "Open Source · API Security",
+      "description": "Multi-tenant API protection service: rate limiting as atomic Redis Lua scripts, credential-stuffing and scan detection, bans and load shedding behind one decision call.",
+      "techstacks": [
+        "Java",
+        "Spring Boot",
+        "Redis",
+        "Lua",
+        "PostgreSQL",
+        "Flyway",
+        "React",
+        "Nginx",
+        "Docker",
+        "AWS",
+        "k6"
+      ],
+      "status": "active",
+      "link": "https://github.com/rarestpreet/Limitzz",
+      "github": "rarestpreet/Limitzz",
+      "preview": "/assets/projects/limitzz.png",
+      "role": "Solo developer",
+      "impact": [
+        {
+          "value": "~460 req/s",
+          "label": "over the internet, 0% errors"
+        },
+        {
+          "value": "125 ms",
+          "label": "P95 latency on AWS EC2"
+        },
+        {
+          "value": "110 / 890",
+          "label": "exact allow/throttle split, 500-request burst"
+        },
+        {
+          "value": "Zero",
+          "label": "downtime blue-green releases"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-24",
+          "title": "Started building",
+          "description": "First version as a rate limiter as a service (RLaaS)."
+        },
+        {
+          "date": "2026-09-07",
+          "title": "Rate limiting moved into one Redis Lua script",
+          "description": "Token Bucket and Anchored Window run atomically in one round trip."
+        },
+        {
+          "date": "2026-09-28",
+          "title": "First k6 load and stress test suite"
+        },
+        {
+          "date": "2026-10-15",
+          "title": "Release pipeline to AWS EC2"
+        },
+        {
+          "date": "2026-10-25",
+          "title": "Renamed RLaaS to Limitzz",
+          "description": "Grew from a rate limiter into adaptive API protection."
+        },
+        {
+          "date": "2026-11-04",
+          "title": "Blue-green deployment with automatic rollback"
+        }
+      ]
+    },
+    {
+      "title": "Shawty",
+      "seoTitle": "Shawty | URL Shortener and Chrome Extension",
+      "featured": true,
+      "category": "Open Source · URL Shortener",
+      "description": "URL shortener and click-analytics API with a write-behind click worker, Limitzz rate-limit tiers and a Manifest V3 Chrome extension that shortens copied links in one click.",
+      "techstacks": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Docker",
+        "AWS",
+        "Chrome Extension",
+        "k6"
+      ],
+      "status": "active",
+      "link": "https://github.com/rarestpreet/Shawty_URL_shortner",
+      "github": "rarestpreet/Shawty_URL_shortner",
+      "preview": "/assets/projects/shawty.png",
+      "role": "Solo developer",
+      "impact": [
+        {
+          "value": "~700/s",
+          "label": "redirects over the internet"
+        },
+        {
+          "value": "186 ms",
+          "label": "P95 redirect latency"
+        },
+        {
+          "value": "0",
+          "label": "ID collisions across 3,854 URLs"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-29",
+          "title": "Started building"
+        },
+        {
+          "date": "2026-10-14",
+          "title": "Chrome extension moved to its own repo",
+          "link": "https://github.com/rarestpreet/shawty-url-shortner-extension"
+        },
+        {
+          "date": "2026-10-27",
+          "title": "CD pipeline and Limitzz rate limiting"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Cloud k6 runs against the EC2 deploy"
+        }
+      ]
+    },
+    {
+      "title": "sher-lockin",
+      "featured": true,
+      "seoTitle": "sher-lockin | Address Intelligence API for India",
+      "category": "Open Source · Geospatial API",
+      "description": "FastAPI service that turns messy free-text Indian addresses into DIGIPIN location codes and back, with a rule-based address parser and Python and TypeScript SDKs.",
+      "techstacks": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Docker",
+        "TypeScript",
+        "Leaflet",
+        "pytest"
+      ],
+      "status": "active",
+      "link": "https://github.com/rarestpreet/Sher-lockin",
+      "github": "rarestpreet/Sher-lockin",
+      "preview": "/assets/projects/sher-lockin.png",
+      "role": "Solo developer",
+      "impact": [
+        {
+          "value": "11,205",
+          "label": "DIGIPIN test points, 0 differences"
+        },
+        {
+          "value": "0.00 → 1.00",
+          "label": "city/district F1 on comma-less addresses"
+        },
+        {
+          "value": "130",
+          "label": "automated tests"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "title": "DIGIPIN encoder, address parser and API"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Google geocoding and the official city list"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Python and TypeScript SDK methods for feedback and places"
+        }
+      ]
+    },
+    {
+      "title": "HearMeOut",
+      "seoTitle": "HearMeOut | Community Q&A Platform",
+      "featured": true,
+      "category": "Open Source · Q&A Platform",
+      "description": "Q&A platform backend in Spring Boot: JWT auth in HTTP-only cookies, email OTP flows, voting, comments, Redis rate limiting and RabbitMQ for async email.",
+      "techstacks": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Docker",
+        "React"
+      ],
+      "status": "active",
+      "link": "https://github.com/rarestpreet/community-qna-platform-backend-springboot",
+      "github": "rarestpreet/community-qna-platform-backend-springboot",
+      "preview": "/assets/projects/hearmeout.png",
+      "role": "Solo developer",
+      "timeline": [
+        {
+          "date": "2026-03-10",
+          "title": "Started building the backend"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "Started the React frontend",
+          "link": "https://github.com/rarestpreet/community-qna-platform-frontend-react"
+        },
+        {
+          "date": "2026-07-02",
+          "title": "Moved email sending onto RabbitMQ"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Deployment-ready release"
+        }
+      ]
+    }
+  ],
+  "hackathons": [],
+  "research": []
+}
