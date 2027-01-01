@@ -27,7 +27,7 @@ export default async function NewsletterPage() {
       />
       <Section id="subscribe" title="Subscribe" className="px-6 pb-2 pt-6">
         <NewsletterSubscription />
-        <ul className="mt-4 space-y-1.5 font-mono text-[11px] text-muted-foreground">
+        <ul className="mt-4 space-y-1.5 font-mono text-[0.6875rem] text-muted-foreground">
           {config.pages.newsletter.promises.map((promise) => (
             <li key={promise}>{`· ${promise}`}</li>
           ))}

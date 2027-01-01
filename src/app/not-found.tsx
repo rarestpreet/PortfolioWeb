@@ -53,13 +53,13 @@ export default async function NotFound() {
             ))
           )}
         </div>
-        <p className="mt-6 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+        <p className="mt-6 font-mono text-[0.6875rem] uppercase tracking-wider text-muted-foreground">
           {config.pages.notFound.eyebrow}
         </p>
-        <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-[28px]">
+        <h1 className="mt-2 text-2xl font-semibold tracking-tight sm:text-[1.75rem]">
           {config.pages.notFound.title}
         </h1>
-        <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted-foreground">
+        <p className="mt-3 max-w-xl text-[0.9375rem] leading-relaxed text-muted-foreground">
           {config.pages.notFound.intro}
         </p>
       </header>
@@ -75,7 +75,7 @@ export default async function NotFound() {
                 <span className="hatch pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                 <span className="relative flex flex-col">
                   <span className="text-sm font-medium">{link.label}</span>
-                  <span className="text-[13px] text-muted-foreground">{link.hint}</span>
+                  <span className="text-[0.8125rem] text-muted-foreground">{link.hint}</span>
                 </span>
                 <ArrowRight className="relative ml-auto size-3.5 text-muted-foreground/50 transition-all duration-200 group-hover:translate-x-0.5 group-hover:text-brand" />
               </Link>

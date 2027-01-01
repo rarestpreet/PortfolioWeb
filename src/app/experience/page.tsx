@@ -96,16 +96,16 @@ export default async function ExperiencePage() {
                   </span>
                 )}
                 <div className="flex min-w-0 flex-col">
-                  <span className="text-[15px] font-semibold tracking-tight">
+                  <span className="text-[0.9375rem] font-semibold tracking-tight">
                     {company}
                   </span>
-                  <span className="text-muted-foreground font-mono text-[11px]">
+                  <span className="text-muted-foreground font-mono text-[0.6875rem]">
                     {city && `${city} · `}
                     {formatTenure(tenure)}
                   </span>
                 </div>
                 {current && (
-                  <span className="border-brand/30 bg-brand/10 text-brand ml-auto rounded border px-1.5 py-px font-mono text-[10px] uppercase tracking-wide">
+                  <span className="border-brand/30 bg-brand/10 text-brand ml-auto rounded border px-1.5 py-px font-mono text-[0.625rem] uppercase tracking-wide">
                     Present
                   </span>
                 )}
@@ -118,16 +118,16 @@ export default async function ExperiencePage() {
                     <TreeItem
                       key={role.role}
                       last={i === roles.length - 1}
-                      elbow="h-[39px]"
+                      elbow="h-[2.4375rem]"
                       className="pt-7"
                     >
                       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                        <h3 className="text-[15px] font-medium">{role.role}</h3>
-                        <span className="text-muted-foreground font-mono text-[11px]">
+                        <h3 className="text-[0.9375rem] font-medium">{role.role}</h3>
+                        <span className="text-muted-foreground font-mono text-[0.6875rem]">
                           {role.year} · {formatTenure(monthsBetween(role.year))}
                         </span>
                       </div>
-                      <p className="text-muted-foreground mt-1 font-mono text-[11px]">
+                      <p className="text-muted-foreground mt-1 font-mono text-[0.6875rem]">
                         {[role.type, mode].filter(Boolean).join(" · ")}
                       </p>
 
@@ -135,7 +135,7 @@ export default async function ExperiencePage() {
                         {role.responsibility.map((line, j) => (
                           <li
                             key={j}
-                            className="text-muted-foreground before:bg-muted-foreground/40 relative pl-4 text-[14px] leading-relaxed before:absolute before:left-0 before:top-[0.7em] before:h-px before:w-2"
+                            className="text-muted-foreground before:bg-muted-foreground/40 relative pl-4 text-[0.875rem] leading-relaxed before:absolute before:left-0 before:top-[0.7em] before:h-px before:w-2"
                           >
                             <Line line={line} />
                           </li>

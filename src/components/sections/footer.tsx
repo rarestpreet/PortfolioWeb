@@ -30,7 +30,7 @@ const Footer = ({
     // -mt-px lets the top line sit on the previous section's bottom border
     // instead of doubling it; pages without one still get a line.
     <footer className="-mt-px">
-      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-y border-dashed border-border px-6 py-4 font-mono text-[11px] text-muted-foreground">
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-y border-dashed border-border px-6 py-4 font-mono text-[0.6875rem] text-muted-foreground">
         <span className="flex items-center gap-1.5">
           <IconTelescopeTripod className="size-3" />
           {visitorCount !== null ? `${visitorCount.toLocaleString()} visitors` : "— visitors"}
@@ -41,7 +41,7 @@ const Footer = ({
       </div>
 
       {footerQuote && (
-        <p className="text-muted-foreground px-6 pt-12 pb-8 text-center text-[15px] italic">
+        <p className="text-muted-foreground px-6 pt-12 pb-8 text-center text-[0.9375rem] italic">
           {footerQuote}
         </p>
       )}

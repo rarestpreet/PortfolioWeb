@@ -371,7 +371,7 @@ export function CodeBlock({
           {({ tokens, getLineProps, getTokenProps }) => {
             const gutterWidth = `${String(tokens.length).length}ch`;
             return (
-              <pre className="font-mono w-max min-w-full text-[13px] leading-6 [tab-size:4]">
+              <pre className="font-mono w-max min-w-full text-[0.8125rem] leading-6 [tab-size:4]">
                 {tokens.map((line, index) => {
                   const lineProps = getLineProps({ line });
                   return (

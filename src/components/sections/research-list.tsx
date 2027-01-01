@@ -36,7 +36,7 @@ const TruncatedTitle = ({ title, maxLength = 60 }) => {
         >
           {displayTitle}
           {isTruncated && (
-            <span className="text-[10px] text-muted-foreground ml-1.5">
+            <span className="text-[0.625rem] text-muted-foreground ml-1.5">
               {isExpanded ? "(collapse)" : "(expand)"}
             </span>
           )}
@@ -51,7 +51,7 @@ const ExpandableAbstract = ({ description }) => {
 
   return (
     <div className="space-y-1.5 md:space-y-2">
-      <h3 className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground md:text-sm md:normal-case md:tracking-normal md:text-foreground">Abstract</h3>
+      <h3 className="text-[0.625rem] font-semibold uppercase tracking-wide text-muted-foreground md:text-sm md:normal-case md:tracking-normal md:text-foreground">Abstract</h3>
 
       <div className="hidden md:block">
         <p className="font-mono text-sm leading-relaxed md:text-base">
@@ -72,7 +72,7 @@ const ExpandableAbstract = ({ description }) => {
           )}
           <button
             onClick={() => setIsExpanded(!isExpanded)}
-            className="text-[10px] text-primary hover:text-primary/80 font-medium"
+            className="text-[0.625rem] text-primary hover:text-primary/80 font-medium"
           >
             {isExpanded ? "Show Less" : "Read More"}
           </button>
@@ -106,14 +106,14 @@ const ResearchList = ({ research }) => {
                         </Badge>
                       )}
                     </div>
-                    <p className="text-[10px] font-medium text-muted-foreground md:text-sm">
+                    <p className="text-[0.625rem] font-medium text-muted-foreground md:text-sm">
                       {item.category}
                     </p>
                   </div>
 
                   <ExpandableAbstract description={item.description} />
 
-                  <div className="flex flex-wrap items-center gap-3 text-[10px] text-muted-foreground md:gap-4 md:text-sm">
+                  <div className="flex flex-wrap items-center gap-3 text-[0.625rem] text-muted-foreground md:gap-4 md:text-sm">
                     <div className="flex items-center gap-1 min-w-0">
                       <Book aria-hidden focusable="false" size={10} className="shrink-0" />
                       <span className="truncate w-48 md:w-72" title={item.journal}>{item.journal}</span>

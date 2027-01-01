@@ -42,10 +42,10 @@ export default function ProjectHero({
               : "border-r last:border-r-0",
           )}
         >
-          <dd className="text-[22px] font-semibold leading-none tracking-tight tabular-nums sm:text-[28px]">
+          <dd className="text-[1.375rem] font-semibold leading-none tracking-tight tabular-nums sm:text-[1.75rem]">
             {s.value}
           </dd>
-          <dt className="text-[12px] leading-snug text-muted-foreground sm:text-[13px]">{s.label}</dt>
+          <dt className="text-[0.75rem] leading-snug text-muted-foreground sm:text-[0.8125rem]">{s.label}</dt>
         </div>
       ))}
     </dl>

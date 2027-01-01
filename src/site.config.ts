@@ -358,6 +358,7 @@ export const siteConfig: SiteConfig = {
     hackerrank: "",
     geeksforgeeks: "",
     hackthebox: "",
+    phone: "",
   },
 
   socialPreviews: {

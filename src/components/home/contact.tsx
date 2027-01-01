@@ -44,7 +44,7 @@ export default function Contact({
 
   return (
     <Section id="contact" title={title}>
-      <p className="px-6 pb-4 pt-5 text-[15px] leading-relaxed text-muted-foreground">
+      <p className="px-6 pb-4 pt-5 text-[0.9375rem] leading-relaxed text-muted-foreground">
         {copy}
       </p>
       <div className={`grid border-t border-dashed border-border ${COLUMNS[[calUrl, true, resumeUrl].filter(Boolean).length]}`}>

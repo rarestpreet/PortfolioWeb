@@ -83,12 +83,12 @@ export function ProjectCard({
 
       <div className="pointer-events-none relative flex min-w-0 flex-col gap-1.5">
         <div className="flex items-center gap-2">
-          <h3 className="text-[15px] font-semibold tracking-tight">
+          <h3 className="text-[0.9375rem] font-semibold tracking-tight">
             {project.title}
           </h3>
           <span
             className={cn(
-              "rounded border px-1.5 py-px font-mono text-[10px] uppercase tracking-wide",
+              "rounded border px-1.5 py-px font-mono text-[0.625rem] uppercase tracking-wide",
               s.className,
             )}
           >
@@ -100,7 +100,7 @@ export function ProjectCard({
               target="_blank"
               rel="noopener noreferrer"
               aria-label={stars !== null && stars > 0 ? `${stars} stars, ${project.title} on GitHub` : `Repo, ${project.title} on GitHub`}
-              className="border-border bg-background/80 text-muted-foreground hover:border-foreground/40 hover:text-foreground pointer-events-auto relative z-10 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 font-mono text-[11px] transition-colors"
+              className="border-border bg-background/80 text-muted-foreground hover:border-foreground/40 hover:text-foreground pointer-events-auto relative z-10 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 font-mono text-[0.6875rem] transition-colors"
             >
               <GithubIcon className="size-3" />
               {stars !== null && stars > 0 ? (
@@ -115,7 +115,7 @@ export function ProjectCard({
           ) : (
             stars !== null &&
             stars > 0 && (
-              <span className="text-muted-foreground flex items-center gap-1 font-mono text-[11px]">
+              <span className="text-muted-foreground flex items-center gap-1 font-mono text-[0.6875rem]">
                 <Star className="size-3" />
                 {stars}
               </span>
@@ -132,7 +132,7 @@ export function ProjectCard({
             <ArrowUpRight className="size-3.5" />
           </a>
         </div>
-        <p className="text-muted-foreground font-mono text-[11px]">
+        <p className="text-muted-foreground font-mono text-[0.6875rem]">
           {kind}
           {focus && (
             <span className="text-muted-foreground/60"> · {focus}</span>
@@ -140,7 +140,7 @@ export function ProjectCard({
         </p>
         <p
           className={cn(
-            "text-muted-foreground text-[13px] leading-relaxed",
+            "text-muted-foreground text-[0.8125rem] leading-relaxed",
             wide ? "line-clamp-3" : "line-clamp-2",
           )}
         >

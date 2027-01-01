@@ -152,7 +152,7 @@ export default async function BlogPost({ params }) {
       <RelatedPosts currentSlug={data.slug} currentType={(data as { type?: string }).type} />
 
       <Section id="newsletter" title="Newsletter" className="px-6 pb-2 pt-5">
-        <p className="mb-4 text-[14px] leading-relaxed text-muted-foreground">
+        <p className="mb-4 text-[0.875rem] leading-relaxed text-muted-foreground">
           Get the next post in your inbox. No spam, unsubscribe any time.
         </p>
         <NewsletterSubscription />

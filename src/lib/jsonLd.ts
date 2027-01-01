@@ -28,7 +28,8 @@ export function getPersonSchema(config: SiteConfig = siteConfig) {
     },
     homeLocation: { "@type": "Place", name: identity.location.label },
     ...(identity.knowsAbout?.length ? { knowsAbout: identity.knowsAbout } : {}),
-    sameAs: getSocials("size-4", socials).flatMap((s) => (s.url ? [s.url] : [])),
+    ...(socials.phone?.trim() ? { telephone: socials.phone.trim() } : {}),
+    sameAs: getSocials("size-4", socials).flatMap((s) => (s.url && /^https?:/i.test(s.url) ? [s.url] : [])),
   };
 }
 

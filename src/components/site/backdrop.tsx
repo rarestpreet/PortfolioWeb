@@ -59,7 +59,7 @@ export default function Backdrop() {
     const readStyles = () => {
       const cs = getComputedStyle(root);
       color = cs.getPropertyValue("--foreground").trim() || color;
-      frameW = parseFloat(cs.getPropertyValue("--frame-width")) * 16 || 768;
+      frameW = parseFloat(cs.getPropertyValue("--frame-width")) * (parseFloat(cs.fontSize) || 16) || 768;
     };
 
     const gutters = () => {

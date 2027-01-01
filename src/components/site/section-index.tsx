@@ -104,7 +104,7 @@ export default function SectionIndex({ items }: { items: IndexItem[] }) {
       className="fixed top-1/2 z-30 hidden -translate-y-1/2 flex-col items-end xl:flex"
       style={{ right: "calc(50% + var(--frame-width) / 2 + 2rem)" }}
     >
-      <span className="mb-3 rounded bg-background px-1.5 py-0.5 font-mono text-[11px] tabular-nums text-muted-foreground">
+      <span className="mb-3 rounded bg-background px-1.5 py-0.5 font-mono text-[0.6875rem] tabular-nums text-muted-foreground">
         {String(index + 1).padStart(2, "0")}
         <span className="text-muted-foreground/40"> / {String(items.length).padStart(2, "0")}</span>
       </span>
